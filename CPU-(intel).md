@@ -28,13 +28,13 @@
 
 ## i7 Spec
 ### i7-8700
-- Cores/Threads: 
+- Cores/Threads: 6/12
 - Maximum Freq(Single/Full): 4.6GHz / **4.3GHz**
 
 ### i7-8700K
-- Cores/Threads: 
+- Cores/Threads: 6/12
 - Maximum Freq(Single/Full): 4.7GHz / **4.3GHz**
 
 ### i7-8086K
-- Cores/Threads: 
+- Cores/Threads: 6/12
 - Maximum Freq(Single/Full): 5.0GHz / **4.3GHz**
