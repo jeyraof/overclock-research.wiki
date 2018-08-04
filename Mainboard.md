@@ -1,7 +1,8 @@
 # tl;dr
 몇 안되는 선택지 중 하나를 고르도록 하는게 좋다.
-1. ASUS - ROG MAXIMUS X HERO
-2. ASROCK - Z370 TAICHI
+1. **MSI - GODLIKE**: 단종 되었지만 구할 수 있으면 가장 좋은 선택지
+2. **ASUS - ROG MAXIMUS X HERO**: 현존 최고 수율
+3. **ASROCK - Z370 TAICHI**: 2의 대체재.
 
 # Brands
 
