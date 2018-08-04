@@ -9,6 +9,11 @@
 
 여러 코어를 사용하는 프로그램을 이용할 때, 오버클럭을 하지 않는다면 최대 효능이 **동일** 하다는 이야기.
 
+## i3 Spec
+### [i3-8100](https://en.wikichip.org/wiki/intel/core_i3/i3-8100)
+- Cores/Threads: 4/4
+- Maximum Freq(Single/Full): 3.6Ghz Fixed
+
 ## i5 Spec
 ### [i5-8400 (cost effectiveness 👍)](https://en.wikichip.org/wiki/intel/core_i5/i5-8400)
 - Cores/Threads: 6/6
